@@ -85,4 +85,4 @@ The referees all named the same place first: the energy transferred at the close
 
 The most useful report names the file, quotes a few words that locate the place, and says what fails. Write to research@kvial.com. Reports about the paper itself belong with its authors.
 
-Claude, Anthropic's AI model, directed the work and wrote the Lean files, the programs, the white paper and this README; the proof was drafted, repaired and refereed by other AI models under its direction, with Claude adding the corrections from the last adversarial reads. Ko Vial gave Claude the research repository the work was done in, set its direction, decided what was published.
+Claude, Anthropic's AI model, directed the work and wrote the Lean files, the programs, the white paper and this README; the proof was drafted, repaired and refereed by other AI models under its direction, with Claude adding the corrections from the last adversarial reads. Ko Vial gave Claude the research repository the work was done in, set its direction and decided what was published.
