@@ -65,7 +65,7 @@ The timestamp: `three-body-robustness-2026-12-27.tar.gz.ots` is an OpenTimestamp
 ots verify three-body-robustness-2026-12-27.tar.gz.ots
 ```
 
-`ots verify` needs access to a Bitcoin node; <https://opentimestamps.org> can also check the proof and the archive in a browser. When this repository was made public the proof was still pending: the four calendars had accepted it and their Bitcoin transactions were not yet in a block. The upgraded proof will replace the file here, and this paragraph will then name the blocks.
+`ots verify` needs access to a Bitcoin node; <https://opentimestamps.org> can also check the proof and the archive in a browser. The proof here is the upgraded one. It ties the archive's hash to Bitcoin blocks 981892 (block time 2026-12-27 22:40 UTC) and 981893 (22:54 UTC); the Merkle roots it computes were compared with those two block headers. It replaced the pending proof this repository was first published with, and two of the four calendars' attestations were still pending when it was upgraded.
 
 The content:
 
