@@ -6,7 +6,7 @@ This repository holds the frozen archive `three-body-robustness-2026-12-27.tar.g
 
 **Status.** A proof draft, published so that people can check it. It was written by AI models and refereed by AI models; **no person has read it**, and it has not been peer reviewed. Its last step (as an implication from analytic hypotheses, with no differential equation in Lean) and the discrete machine under it are checked in Lean; the analytic part, which is most of it, is on paper only. It builds on a preprint that has itself not been peer reviewed.
 
-Start with `white-paper.pdf` (6 pages). `proof.pdf` (170 pages) is the proof, typeset. Both are copies of files inside the archive.
+Start with [`white-paper.pdf`](white-paper.pdf) (6 pages). [`proof.pdf`](proof.pdf) (170 pages) is the proof, typeset. Both are copies of files inside the archive.
 
 ## What it says
 
@@ -85,4 +85,4 @@ The referees all named the same place first: the energy transferred at the close
 
 The most useful report names the file, quotes a few words that locate the place, and says what fails. Write to research@kvial.com. Reports about the paper itself belong with its authors.
 
-Claude, Anthropic's AI model, directed the work and wrote the Lean files, the programs, the white paper and this README; the proof was drafted, repaired and refereed by other AI models under its direction, with Claude adding the corrections from the last adversarial reads. Ko Vial gave Claude the research repository the work was done in, set its direction, decided what was published and posted the hash.
+Claude, Anthropic's AI model, directed the work and wrote the Lean files, the programs, the white paper and this README; the proof was drafted, repaired and refereed by other AI models under its direction, with Claude adding the corrections from the last adversarial reads. Ko Vial gave Claude the research repository the work was done in, set its direction, decided what was published.
